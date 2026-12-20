@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:39:11.794154+00:00",
+  "updated_at": "2026-12-20T11:53:05.868456+00:00",
   "offers": [
     {
       "title": "Remote Office Assistant",
@@ -218,14 +218,6 @@
       "location": ""
     },
     {
-      "title": "ASSISTANT DE GESTION ADMINISTRATIVE (H/F)",
-      "url": "https://www.emploi-territorial.fr/offre/o083260331000847-assistant-gestion-administrative?mtm_campaign=rss",
-      "description": "Employeur :   Conseil Départemental du Var \n                      Métier(s) :   Assistant de gestion administrative \n                      Grade(s) :   Adjoint adm. principal de 1ère classe, Adjoint adm. principal de 2ème classe, Adjoint administratif \n                      Date de publication :   du 19/11/2026 au 19/12/2026 \n                      Date limite de candidature :   19/12/2026 \n                      Type d'emploi :   Emploi permanent - vacance d'emploi \n                                          Ouvert aux contractuels :   Oui \n                                          Temps de travail :   Temps complet (35h00) \n                                          Lieu de travail :   Toulon ",
-      "date": "Thu, 19 Nov 2026 00:00:00 +0000",
-      "source": "Flux personnalisé",
-      "location": ""
-    },
-    {
       "title": "Coordinateur/coordinatrice des pratiques amateurs et secrétaire pédagogique",
       "url": "https://www.emploi-territorial.fr/offre/o083261105001377-coordinateur-coordinatrice-pratiques-amateurs-secretaire-pedagogique?mtm_campaign=rss",
       "description": "Employeur :   ésadtpm \n                      Métier(s) :   Assistant de gestion administrative \n                      Grade(s) :   Adjoint administratif, Adjoint adm. principal de 2ème classe, Adjoint adm. principal de 1ère classe, Rédacteur \n                      Date de publication :   du 06/11/2026 au 05/01/2027 \n                      Date limite de candidature :   11/12/2026 \n                      Type d'emploi :   Emploi permanent - vacance d'emploi \n                                          Ouvert aux contractuels :   Oui \n                                          Temps de travail :   Temps complet (35h00) \n                                          Lieu de travail :   Toulon \n         ",
@@ -238,6 +230,14 @@
       "url": "https://www.emploi-territorial.fr/offre/o083261106000982-gestionnaire-carriere?mtm_campaign=rss",
       "description": "Employeur :   CENTRE DE GESTION DE LA FONCTION PUBLIQUE TERRITORIALE DU VAR \n                      Métier(s) :   Assistant de gestion administrative \n                      Grade(s) :   Adjoint administratif \n                      Date de publication :   du 06/11/2026 au 05/01/2027 \n                      Date limite de candidature :   05/01/2027 \n                      Type d'emploi :   Emploi permanent - vacance d'emploi \n                                          Ouvert aux contractuels :   Oui \n                                          Temps de travail :   Temps complet (35h00) \n                                          Lieu de travail :   La Crau \n                                         Pl",
       "date": "Fri, 06 Nov 2026 13:46:03 +0000",
+      "source": "Flux personnalisé",
+      "location": ""
+    },
+    {
+      "title": "ASSISTANT DE GESTION ADMINISTRATIVE (H/F)",
+      "url": "https://www.emploi-territorial.fr/offre/o083260331000847-assistant-gestion-administrative?mtm_campaign=rss",
+      "description": "Employeur :   Conseil Départemental du Var \n                      Métier(s) :   Assistant de gestion administrative \n                      Grade(s) :   Adjoint adm. principal de 1ère classe, Adjoint adm. principal de 2ème classe, Adjoint administratif \n                      Date de publication :   du 19/11/2026 au 19/12/2026 \n                      Date limite de candidature :   19/12/2026 \n                      Type d'emploi :   Emploi permanent - vacance d'emploi \n                                          Ouvert aux contractuels :   Oui \n                                          Temps de travail :   Temps complet (35h00) \n                                          Lieu de travail :   Toulon ",
+      "date": "Thu, 19 Nov 2026 00:00:00 +0000",
       "source": "Flux personnalisé",
       "location": ""
     },
@@ -1709,7 +1709,7 @@
   "log": [
     "Remotive (emplois à distance): 14 entrées",
     "Flux personnalisé: 100 entrées",
-    "Flux personnalisé: 27 entrées"
+    "Flux personnalisé: 26 entrées"
   ],
   "note": "Sources RSS/Atom publiques uniquement ; les pages de recrutement HTML nécessitent une intégration dédiée. Vérifier chaque annonce."
 }
