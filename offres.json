@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:46:24.414801+00:00",
+  "updated_at": "2027-01-01T14:46:25.944349+00:00",
   "offers": [
     {
       "title": "Remote Office Assistant",
@@ -1789,7 +1789,7 @@
   "log": [
     "Remotive (emplois à distance): 9 entrées",
     "Flux personnalisé: 100 entrées",
-    "Flux personnalisé: 24 entrées"
+    "Flux personnalisé: 23 entrées"
   ],
   "note": "Sources RSS/Atom publiques uniquement ; les pages de recrutement HTML nécessitent une intégration dédiée. Vérifier chaque annonce."
 }
